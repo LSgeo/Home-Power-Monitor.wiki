@@ -7,4 +7,4 @@ Next step is to monitor for a dropping level over 3 hours and raise an alarm. Bu
 Outstanding issues
 - Scaling not sure scaling is correct - need to zero transmitter and see what returns.
 - Code for trend display still required, outputting a csv file to sd card at present.
-  Need to check if xml formatted file would be better?? Would I be able to read it directly without importing excel (linux Open Office)
+  Need to check if xml formatted file would be better?? Would I be able to read it directly without importing to excel (linux Open Office)
